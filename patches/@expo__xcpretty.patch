@@ -1,0 +1,13 @@
+diff --git a/build/Formatter.js b/build/Formatter.js
+index 7644a2ba018bcbaf259cbb9ce0f900eca57b0970..6208c17b1cf096ffb2a11aff9651e08384e928d0 100644
+--- a/build/Formatter.js
++++ b/build/Formatter.js
+@@ -812,7 +812,7 @@ function formatWarningOrError({ projectRoot, filePath, reason, cursor, lineText,
+     }
+ }
+ function fill(width) {
+-    return Array(width).join(' ');
++    return width >= 0 ? Array(width).join(' ') : '';
+ }
+ // Dim values like `[-Wnullability-completeness]`
+ function grayOutMatch(text, reg) {

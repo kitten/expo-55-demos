@@ -1,0 +1,6 @@
+packages:
+  - apps/*
+
+patchedDependencies:
+  '@expo/xcpretty': patches/@expo__xcpretty.patch
+  expo-widgets: patches/expo-widgets.patch
