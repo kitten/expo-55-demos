@@ -4,7 +4,7 @@
     "slug": "expo-55-split-view",
     "version": "1.0.0",
     "icon": "./assets/images/icon.png",
-    "scheme": "expo55demos",
+    "scheme": "expo55splitview",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon",

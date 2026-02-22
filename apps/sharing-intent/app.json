@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "expo-55-sharing-intent",
+    "slug": "expo-55-sharing-intent",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "expo55sharingintent",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "icon": "./assets/expo.icon",
+      "bundleIdentifier": "com.kitten.expo-55-sharing-intent"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-image",
+      ["expo-sharing", {
+        "ios": {
+          "enabled": true,
+          "activationRule": {
+            "supportsImageWithMaxCount": 1
+          }
+        },
+        "android": {
+          "enabled": true,
+          "singleShareMimeTypes": ["image/*"],
+          "multipleShareMimeTypes": ["image/*"]
+        }
+      }]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}

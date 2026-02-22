@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "expo-55-widget",
+    "slug": "expo-55-widget",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "expo55widget",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "icon": "./assets/expo.icon",
+      "bundleIdentifier": "com.kitten.expo-55-widget"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-image",
+      [
+        "expo-widgets",
+        {
+          "widgets": [
+            {
+              "name": "DeliveryWidget",
+              "displayName": "Delivery Status",
+              "description": "Where is my parcel?",
+              "supportedFamilies": ["systemMedium", "systemSmall", "accessoryCircular", "accessoryRectangular"]
+            }
+          ]
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": false
+    }
+  }
+}
