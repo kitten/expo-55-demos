@@ -1,6 +1,9 @@
 packages:
   - apps/*
 
+onlyBuiltDependencies:
+  - '@shopify/react-native-skia'
+
 patchedDependencies:
   '@expo/xcpretty': patches/@expo__xcpretty.patch
   expo-widgets: patches/expo-widgets.patch

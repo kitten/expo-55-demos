@@ -14,7 +14,7 @@
     "android": {
       "config": {
         "googleMaps": {
-          "apiKey": "AIzaSyA2C9ctnqICBF519ota-960qVp_U6dvEWU"
+          "apiKey": "<replace-me>"
         }
       },
       "adaptiveIcon": {
